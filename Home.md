@@ -2,4 +2,4 @@ KU Polls
 ----
 
 * [Vision Statement](https://github.com/Neckkatie/ku-polls/wiki/Requirement)
-* [Requirements]()
+* [Requirements](https://github.com/Neckkatie/ku-polls/wiki/Vision-statement)
